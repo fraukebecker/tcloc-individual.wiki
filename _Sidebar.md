@@ -9,3 +9,4 @@
 - [Enabling others to join games](/fraukebecker/tcloc-individual/wiki/Enabling-others-to-join-games)<br>
 
 [What are activity cards?](/fraukebecker/tcloc-individual/wiki/What-are-activity-cards%3F)<br>
+
