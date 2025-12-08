@@ -10,4 +10,7 @@ The activity cards can be displayed in the **Friends List** in the Discord deskt
 
 ### Example
 
-In this section provide an example of the conceptual information you plan to provide. A specific example often helps your users better understand a concept.
+Activity card in the desktop version:<br>
+![Activity card in the desktop version](/fraukebecker/tcloc-individual/blob/main/Activity_card_desktop.png)<br>
+Activity card in the mobile version:<br>
+![Activity card in the mobile version](/fraukebecker/tcloc-individual/blob/main/Activity_card_mobile.jpg)
