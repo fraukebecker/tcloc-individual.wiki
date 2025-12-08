@@ -1,11 +1,12 @@
 ## Concept
 ### Summary
 
-In this section provide a brief summary of the conceptual information you plan to provide. This should allow the users to understand what they will find on this page.
+Activity cards on Discord show different types of real-time activities of users. This section describes the different types of activities that can be displayed.
 
 ### Detailed Overview
 
-In this section provide the details related to your conceptual information. This should allow the users to deep dive into understanding the concept. Use appropriate graphic or video files to explain the details.
+For now, there is only one type of activity that can be displayed in activity cards: gaming. Whenever a member on a server is playing a game, this is displayed in the activity card. In the future, further activities will be available as well, including game achievements, Spotify, Crunchyroll, and more.
+The activity cards can be displayed in the **Friends List** in the Discord desktop version and on the user profile in the mobile app.
 
 ### Example
 
