@@ -7,7 +7,7 @@
 * [Controlling the visibility of shared activities per server](/fraukebecker/tcloc-individual/wiki/Controlling-the-visibility-of-shared-activities-per-server)
 * [Setting the visibility of the connection activity](/fraukebecker/tcloc-individual/wiki/Setting-the-visibility-of-the-connection-activity)
 * [Setting the visibility of the games activity](/fraukebecker/tcloc-individual/wiki/Setting-the-visibility-of-the-games-activity)
-[Clearing the games activity history](/fraukebecker/tcloc-individual/wiki/Clearing-the-games-activity-history)
+* [Clearing the games activity history](/fraukebecker/tcloc-individual/wiki/Clearing-the-games-activity-history)
 * [Enabling others to join games](/fraukebecker/tcloc-individual/wiki/Enabling-others-to-join-games)<br>
 
 
