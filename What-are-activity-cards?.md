@@ -11,6 +11,6 @@ The activity cards can be displayed in the **Friends List** in the Discord deskt
 ### Example
 
 Activity card in the desktop version:<br>
-![Activity card in the desktop version](/fraukebecker/tcloc-individual/blob/main/Activity_card_desktop.png)<br>
+<img src="/fraukebecker/tcloc-individual/blob/main/Activity_card_desktop.png" width="900px"><br>
 Activity card in the mobile version:<br>
-![Activity card in the mobile version](/fraukebecker/tcloc-individual/blob/main/Activity_card_mobile.jpg)
+<img src="/fraukebecker/tcloc-individual/blob/main/Activity_card_mobile.jpg" width="400px">
