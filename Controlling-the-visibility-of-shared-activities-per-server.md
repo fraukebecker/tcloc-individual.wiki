@@ -1,19 +1,28 @@
 ## Summary
 
-In this section provide a brief summary of the task or procedure information you plan to provide. This should allow the users to understand what they will achieve when following the steps described on this page.
+If you want to control which servers can see your recent activity, you can disable or enable settings per server.
+
+> [!NOTE]
+> **Activity Status** is automatically enabled for servers you join. However, you can adjust this default setting for servers with over 200 members in your Global Settings menu.
 
 ## Prerequisites
 
-In this section provide information on the steps, knowledge, or artifacts that the users need to have before trying to follow the steps of your task. This should ensure that the users are properly prepared to perform the steps described on this page.
+You are logged in as a user on Discord.
 
 ## Steps
 
-In this section provide the steps that the users need to follow to achieve the needed result. Make sure you focus on the exact steps that the user needs to perform.
+1. Navigate to the server where you would like to enable or disable the **Activity Status** settings.
+
+2. Right-click the server’s name or select the dropdown menu.<br>
+![Privacy Settings](/fraukebecker/tcloc-individual/blob/main/Server_Privacy_Settings.png)
+
+3. Select **Privacy Settings** to toggle the **Share my activity** setting.<br>
+![Toggle activity sharing on or off in the Activity Settings per server](/fraukebecker/tcloc-individual/blob/main/Privacy_Settings_toggle.png)  
 
 ## Result
 
-In this section provide information on the expected result, once the user performs the steps of the task.
+You have toggled the activity sharing on or off.<br>
 
-## Example
-
-In this section example on performing the steps to achieve the expected result.
+> [!NOTE]
+> Members of a disabled server will still be able to see your activity if they’re also friends with you or if they share another server with you where your activity is allowed.<br>
+Although the **Activity Status** may be turned off for a specific server, you’ll still see the status on your end unless you have it fully disabled.
