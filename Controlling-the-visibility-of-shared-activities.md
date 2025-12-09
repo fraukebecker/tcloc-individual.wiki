@@ -1,19 +1,24 @@
 ## Summary
 
-In this section provide a brief summary of the task or procedure information you plan to provide. This should allow the users to understand what they will achieve when following the steps described on this page.
+In your global settings, you can control whether detectable games or applications that support rich presence are shown to others, regardless of whether they’re friends or not.
 
 ## Prerequisites
 
-In this section provide information on the steps, knowledge, or artifacts that the users need to have before trying to follow the steps of your task. This should ensure that the users are properly prepared to perform the steps described on this page.
+You are logged in as a user on Discord.
 
 ## Steps
 
-In this section provide the steps that the users need to follow to achieve the needed result. Make sure you focus on the exact steps that the user needs to perform.
+1. Select User Settings.<br>
+![User Settings](/fraukebecker/tcloc-individual/blob/main/User_settings.png)
+
+2. Select **Activity Privacy** where you will find your activity settings.
+
+3. Enable or disable your activity status by toggling the following settings:
+* **Share my activity**: Controls whether or not others on Discord can see your activity sharing.
+* **Automatically share my activity when joining a server**: Determines if your activity is visible by default in new servers that you join.
+* **My Servers**: Customize your activity sharing by enabling or disabling your activity sharing on a per server basis.<br>
+<img src="/fraukebecker/tcloc-individual/blob/main/Activity_Privacy.png" width="800px">
 
 ## Result
 
-In this section provide information on the expected result, once the user performs the steps of the task.
-
-## Example
-
-In this section example on performing the steps to achieve the expected result.
+If your activity sharing is enabled on a server, you’ll see a check mark next to its name. If disabled, you’ll see an X instead.
