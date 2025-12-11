@@ -1,19 +1,24 @@
 ## Summary
 
-In this section provide a brief summary of the task or procedure information you plan to provide. This should allow the users to understand what they will achieve when following the steps described on this page.
+While viewing your user profile, you can also clear your game history to clear it from your activity history. 
 
 ## Prerequisites
 
-In this section provide information on the steps, knowledge, or artifacts that the users need to have before trying to follow the steps of your task. This should ensure that the users are properly prepared to perform the steps described on this page.
+You are logged in as a user on Discord.
 
 ## Steps
 
-In this section provide the steps that the users need to follow to achieve the needed result. Make sure you focus on the exact steps that the user needs to perform.
+1. Select your user profile in the lower-left corner of the app to view your user status menu.<br>
+<img src="/fraukebecker/tcloc-individual/blob/main/User_profile.png" width="300px" alt="Open user profile"><br>
+2. Select your profile avatar to view your full profile.
+3. Select the **Activity** tab.<br>
+<img src="/fraukebecker/tcloc-individual/blob/main/User_profile_activity.png" width="900px" alt="Games history in the Activity tab"><br>
+The history of games that you have played is opened.
+4. Select **Clear Game History**.<br>
+<img src="/fraukebecker/tcloc-individual/blob/main/User_profile_clear_history.png" width="900px" alt="Clear Game History"><br>
+5. In the dialog **Clear Game History**, select **Clear**.<br>
+<img src="/fraukebecker/tcloc-individual/blob/main/User_profile_clear_button.png" width="200px" alt="Clear Game History"><br>
 
 ## Result
 
-In this section provide information on the expected result, once the user performs the steps of the task.
-
-## Example
-
-In this section example on performing the steps to achieve the expected result.
+The history of games that you have played is deleted.
