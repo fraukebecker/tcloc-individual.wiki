@@ -9,6 +9,7 @@
 * [Setting the visibility of the games activity](/fraukebecker/tcloc-individual/wiki/Setting-the-visibility-of-the-games-activity)
 * [Clearing the games activity history](/fraukebecker/tcloc-individual/wiki/Clearing-the-games-activity-history)
 * [Enabling others to join games](/fraukebecker/tcloc-individual/wiki/Enabling-others-to-join-games)<br>
+* [Viewing a game profile](/fraukebecker/tcloc-individual/wiki/Viewing-a-game-profile)
 
 
 
