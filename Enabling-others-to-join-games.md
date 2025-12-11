@@ -1,19 +1,19 @@
 ## Summary
 
-In this section provide a brief summary of the task or procedure information you plan to provide. This should allow the users to understand what they will achieve when following the steps described on this page.
+If you are sharing your activity and playing a game that supports rich presence, friends and other server members who are in the same voice channel as you, can join the same game you’re playing.
 
 ## Prerequisites
 
-In this section provide information on the steps, knowledge, or artifacts that the users need to have before trying to follow the steps of your task. This should ensure that the users are properly prepared to perform the steps described on this page.
+You are logged in as a user on Discord.
 
 ## Steps
-
-In this section provide the steps that the users need to follow to achieve the needed result. Make sure you focus on the exact steps that the user needs to perform.
+1. Under **Activity Settings**, select **Activity Privacy**.<br>
+2. Scroll to the section **Who can join my games**.<br>
+<img src="/fraukebecker/tcloc-individual/blob/main/Activity_settings_games.png" width="700px" alt="Activity Settings"><br>
+2. Enable or disable other people to join your games by toggling the following settings:<br>
+* **Allow friends to join my game**
+* **Allow voice channel participants to join my game**
 
 ## Result
 
-In this section provide information on the expected result, once the user performs the steps of the task.
-
-## Example
-
-In this section example on performing the steps to achieve the expected result.
+You have toggled game accessibility for different friend user groups on or off.
